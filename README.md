@@ -31,6 +31,14 @@ java -cp build/classes Main
 
 Most exercise classes do not have their own `main` method. They are static-method exercises intended to be called from another Java class or a Java shell rather than run as standalone command-line programs.
 
+## Known issues
+
+The code here is kept exactly as it was submitted. These bugs were found during a 2026 review and deliberately **not** fixed in the archived code:
+
+- `NumberToWords` does not print `Zero` correctly for an input of `0`, because zero is not handled before the digits are reversed.
+
+Tested fixes are preserved, unmerged, on the [`fix/number-to-words-zero`](https://github.com/aldridge-fonseca/Java-Programming-Masterclass-for-Software-Developers/tree/fix/number-to-words-zero) branch ([pull request #2](https://github.com/aldridge-fonseca/Java-Programming-Masterclass-for-Software-Developers/pull/2)), if you ever need working versions.
+
 ## Limitations
 
 - There is no project build system or automated test suite.
