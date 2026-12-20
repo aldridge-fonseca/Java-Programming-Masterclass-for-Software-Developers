@@ -1,5 +1,9 @@
 public class NumberToWords {
     public static void numberToWords(int number) {
+        if (number == 0) {
+            System.out.println("Zero");
+            return;
+        }
         int digits = getDigitCount(number);
         number = reverse(number);
         int digitsrev = getDigitCount(number);

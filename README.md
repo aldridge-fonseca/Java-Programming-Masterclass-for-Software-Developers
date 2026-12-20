@@ -31,9 +31,18 @@ java -cp build/classes Main
 
 Most exercise classes do not have their own `main` method. They are static-method exercises intended to be called from another Java class or a Java shell rather than run as standalone command-line programs.
 
+## Number-to-words regression check
+
+After compiling the code above, run the following commands. The check exits silently on success.
+
+```bash
+javac -cp build/classes -d build/classes tests/NumberToWordsTest.java
+java -cp build/classes NumberToWordsTest
+```
+
 ## Limitations
 
-- There is no project build system or automated test suite.
+- There is no project build system.
 - The repository does not include a complete course curriculum, prompts, or course-provided solution material.
 - Most classes are not standalone command-line programs.
 - Implementations are preserved as coursework and are not hardened or packaged for reuse.
